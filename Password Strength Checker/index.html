@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Password Strength Checker</h1>
+            <p class="subtitle">Check how strong your password is</p>
+            
+            <div class="input-group">
+                <input 
+                    type="password" 
+                    id="passwordInput" 
+                    placeholder="Enter your password"
+                    autocomplete="off"
+                >
+                <button type="button" id="toggleBtn" class="toggle-btn">
+                    <span class="eye-icon">👁</span>
+                </button>
+            </div>
+            
+            <div class="strength-section">
+                <div class="strength-bar">
+                    <div class="strength-fill" id="strengthFill"></div>
+                </div>
+                <p class="strength-text" id="strengthText">Enter a password</p>
+            </div>
+            
+            <div class="checklist" id="checklist">
+                <div class="check-item" data-rule="length">
+                    <span class="check-icon">✔</span>
+                    <span>At least 8 characters</span>
+                </div>
+                <div class="check-item" data-rule="uppercase">
+                    <span class="check-icon">✔</span>
+                    <span>Uppercase letter (A-Z)</span>
+                </div>
+                <div class="check-item" data-rule="lowercase">
+                    <span class="check-icon">✔</span>
+                    <span>Lowercase letter (a-z)</span>
+                </div>
+                <div class="check-item" data-rule="number">
+                    <span class="check-icon">✔</span>
+                    <span>Number (0-9)</span>
+                </div>
+                <div class="check-item" data-rule="special">
+                    <span class="check-icon">✔</span>
+                    <span>Special character (!@#$%^&*)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
